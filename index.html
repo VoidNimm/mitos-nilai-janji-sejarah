@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mitos Nilai, Janji Sejarah · Pameran Arsip Sejarah Uang</title>
+  <meta name="description" content="Pameran esai digital tentang keterkaitan uang dengan sejarah manusia: dari koin Lydia dan patronase lukisan abad ke-17 hingga pencakar langit kapital dan pasar algoritmik.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#pameran" data-i18n="skip">Langsung ke isi pameran</a>
+
+  <header class="gallery-bar" role="banner">
+    <div class="gallery-bar__inner">
+      <button
+        type="button"
+        class="index-trigger"
+        id="indexOpenBtn"
+        aria-expanded="false"
+        aria-controls="indexDrawer"
+        aria-label="Buka daftar ruang pamer"
+        data-i18n-aria="index_open_aria"
+      >
+        <svg class="icon-stroke" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true" focusable="false">
+          <path d="M1 2h16M1 7h16M1 12h16" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+        </svg>
+        <span>Index</span>
+      </button>
+
+      <a
+        href="#pembuka"
+        class="museum-crest"
+        aria-label="Arsip Numismatika dan Sejarah Moneter"
+        data-i18n-aria="crest_aria"
+      >
+        <span data-i18n="crest_1">ARSIP</span>
+        <span data-i18n="crest_2">NUMISMATIKA</span>
+        <span data-i18n="crest_3">&amp; SEJARAH</span>
+        <span data-i18n="crest_4">MONETER</span>
+      </a>
+
+      <div class="gallery-bar__right">
+        <div class="bar-controls">
+          <div class="lang-switch" role="group" aria-label="Pilihan bahasa" data-i18n-aria="lang_group_aria">
+            <button type="button" class="lang-btn is-active" data-lang-set="id" aria-pressed="true">ID</button>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <button type="button" class="lang-btn" data-lang-set="en" aria-pressed="false">EN</button>
+          </div>
+          <button
+            type="button"
+            class="notes-toggle is-active"
+            id="notesToggleBtn"
+            aria-pressed="true"
+            aria-label="Tampilkan atau sembunyikan catatan spesimen"
+            title="Tampilkan atau sembunyikan catatan spesimen"
+            data-i18n-aria="notes_aria"
+            data-i18n-title="notes_aria"
+          >
+            <svg class="icon-stroke" width="15" height="15" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="1.3"/>
+              <circle cx="8" cy="8" r="1.5" fill="currentColor"/>
+            </svg>
+            <span data-i18n="notes_state">CATATAN</span>
+          </button>
+        </div>
+        <div class="exhibition-ribbon" data-i18n="ribbon">Pameran arsip terbuka</div>
+      </div>
+      <span class="gallery-bar__progress" id="scrollProgress" aria-hidden="true"></span>
+    </div>
+  </header>
+
+  <aside class="index-drawer" id="indexDrawer" aria-hidden="true" aria-labelledby="indexTitle">
+    <div class="index-drawer__backdrop" id="indexBackdrop"></div>
+    <div class="index-drawer__panel" id="indexPanel" role="dialog" aria-modal="true" aria-labelledby="indexTitle">
+      <div class="index-drawer__head">
+        <h2 id="indexTitle" data-i18n="index_heading">Daftar Ruang Pamer</h2>
+        <button
+          type="button"
+          class="index-close"
+          id="indexCloseBtn"
+          aria-label="Tutup daftar ruang pamer"
+          data-i18n-aria="index_close_aria"
+        >
+          <svg class="icon-stroke" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path d="M2.5 2.5l11 11M13.5 2.5l-11 11" stroke="currentColor" stroke-width="1.4"/>
+          </svg>
+          <span data-i18n="index_close">Tutup</span>
+        </button>
+      </div>
+      <p class="index-drawer__intro" data-i18n="index_intro">
+        Lima ruang kronologis menelusuri bagaimana perubahan wujud uang merombak seni, kedaulatan negara, arsitektur kota, dan cara manusia membaca kenyataan.
+      </p>
+      <ol class="index-list">
+        <li>
+          <a href="#pembuka" class="index-link">
+            <span class="index-link__era">600 SM – 2026</span>
+            <span class="index-link__title" data-i18n="nav_0">Beranda Pameran: Mitos Nilai, Janji Sejarah</span>
+            <span class="index-link__medium" data-i18n="nav_0_sub">Panorama kolase pembuka</span>
+          </a>
+        </li>
+        <li>
+          <a href="#prolog" class="index-link">
+            <span class="index-link__era">1792</span>
+            <span class="index-link__title" data-i18n="nav_1">Tesis Kuratorial: Janji di Atas Garis Buku Besar</span>
+            <span class="index-link__medium" data-i18n="nav_1_sub">Ukiran intaglio &amp; kontrak kepercayaan</span>
+          </a>
+        </li>
+        <li>
+          <a href="#babak-patronase" class="index-link">
+            <span class="index-link__era">600 SM – 1650</span>
+            <span class="index-link__title" data-i18n="nav_2">Harga Sebuah Pandangan: Logam, Niaga, &amp; Kanvas</span>
+            <span class="index-link__medium" data-i18n="nav_2_sub">Lydia, Firenze, &amp; Bursa Amsterdam</span>
+          </a>
+        </li>
+        <li>
+          <a href="#babak-kedaulatan" class="index-link">
+            <span class="index-link__era">1694 – 1913</span>
+            <span class="index-link__title" data-i18n="nav_3">Kemudi Kekaisaran: Uang Kertas &amp; Utang Negara</span>
+            <span class="index-link__medium" data-i18n="nav_3_sub">Bank sentral, emas, &amp; ekspansi kolonial</span>
+          </a>
+        </li>
+        <li>
+          <a href="#babak-kapital" class="index-link">
+            <span class="index-link__era">1914 – 1971</span>
+            <span class="index-link__title" data-i18n="nav_4">Katedral Kapital &amp; Jalan Raya Kertas Hijau</span>
+            <span class="index-link__medium" data-i18n="nav_4_sub">Menara kredit 1929 hingga Bretton Woods</span>
+          </a>
+        </li>
+        <li>
+          <a href="#babak-algoritma" class="index-link">
+            <span class="index-link__era">1971 – 2026</span>
+            <span class="index-link__title" data-i18n="nav_5">Para Filsuf di Depan Mesin Probabilitas</span>
+            <span class="index-link__medium" data-i18n="nav_5_sub">Uang fiat murni &amp; pasar algoritmik</span>
+          </a>
+        </li>
+      </ol>
+    </div>
+  </aside>
+
+  <main id="pameran">
+    <section class="hero" id="pembuka" aria-labelledby="heroTitle">
+      <div class="hero__stage">
+        <div class="hero__meta hero__meta--left">
+          <p data-i18n="hero_left_1">Kronik Nilai</p>
+          <p data-i18n="hero_left_2">&amp; Peradaban</p>
+        </div>
+
+        <div class="hero__title-wrap">
+          <h1 id="heroTitle" class="hero__title">
+            <span class="hero__line-mask"><span class="hero__line-inner" data-i18n="hero_title_1">Mitos Nilai,</span></span>
+            <span class="hero__line-mask"><span class="hero__line-inner" data-i18n="hero_title_2">Janji Sejarah</span></span>
+          </h1>
+        </div>
+
+        <div class="hero__meta hero__meta--right">
+          <p data-i18n="hero_right_1">600 SM · Lydia</p>
+          <p data-i18n="hero_right_2">2026 · Algoritma</p>
+        </div>
+      </div>
+
+      <div class="hero__frieze" aria-label="Kolase pembuka pameran sejarah uang" data-i18n-aria="frieze_aria">
+        <img
+          src="assets/youth-gaze.png"
+          alt="Lukisan pemuda klasik duduk berbalut kain zamrud menengadah ke arah judul pameran"
+          data-i18n-alt="alt_youth"
+          class="frieze-figure frieze-figure--youth"
+          width="676"
+          height="956"
+        >
+        <img
+          src="assets/franklin-helm.png"
+          alt="Ukiran Benjamin Franklin memegang kemudi kapal berbentuk koin emas sepuluh rubel"
+          data-i18n-alt="alt_franklin"
+          class="frieze-figure frieze-figure--franklin"
+          width="1005"
+          height="1342"
+        >
+        <img
+          src="assets/capital-tower.png"
+          alt="Potongan gedung pencakar langit Art Deco menjulang di balik awan"
+          data-i18n-alt="alt_tower"
+          class="frieze-figure frieze-figure--tower"
+          width="413"
+          height="706"
+        >
+        <img
+          src="assets/baroque-clouds.png"
+          alt=""
+          aria-hidden="true"
+          class="frieze-figure frieze-figure--clouds-left"
+          width="800"
+          height="393"
+        >
+        <img
+          src="assets/baroque-clouds.png"
+          alt=""
+          aria-hidden="true"
+          class="frieze-figure frieze-figure--clouds-mid"
+          width="800"
+          height="393"
+        >
+        <img
+          src="assets/baroque-clouds.png"
+          alt=""
+          aria-hidden="true"
+          class="frieze-figure frieze-figure--clouds-right"
+          width="800"
+          height="393"
+        >
+      </div>
+    </section>
+
+    <section class="prologue" id="prolog" aria-labelledby="prologueHeading">
+      <div class="washington-ledge">
+        <figure class="washington-ledge__figure">
+          <img
+            src="assets/washington-pointing.png"
+            alt="Ukiran George Washington bertumpu pada garis batas galeri sambil menunjuk ke teks tesis sejarah di bawahnya"
+            data-i18n-alt="alt_washington"
+            width="652"
+            height="378"
+            loading="lazy"
+          >
+        </figure>
+        <div class="washington-ledge__rule" aria-hidden="true"></div>
+      </div>
+
+      <div class="gallery-wrap prologue__grid">
+        <div class="placard-rail">
+          <dl class="specimen-meta">
+            <div>
+              <dt data-i18n="meta_era_label">Rentang Kajian</dt>
+              <dd class="tabular" data-i18n="meta_era_val">600 SM – 2026 M</dd>
+            </div>
+            <div>
+              <dt data-i18n="meta_medium_label">Artefak</dt>
+              <dd data-i18n="prolog_medium">Logam mulia, kanvas minyak, uang kertas intaglio, terminal pasar</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="prologue__statement">
+          <h2 id="prologueHeading" data-i18n="prolog_heading">
+            Sejarah jarang berbelok oleh pedang semata; ia bergerak mengikuti siapa yang berhak menamai utang dan meyakinkan orang asing untuk mempercayai selembar tanda.
+          </h2>
+          <div class="broadsheet-columns">
+            <p data-i18n="prolog_p1">
+              Sebelum koin pertama ditempa dari elektrum di Sungai Pactolus, Kerajaan Lydia sekitar 600 SM, pajak dan perdagangan bergantung pada takaran gandum serta timbangan perak di kuil. Ketika penguasa membubuhkan cap singa di atas kepingan logam, nilai tidak lagi ditimbang setiap kali berpindah tangan, melainkan dibaca langsung melalui lambang kekuasaan.
+            </p>
+            <p data-i18n="prolog_p2">
+              Sejak detik itu, uang dan sejarah saling mengunci. Koin mendanai prajurit bayaran Yunani dan jalan batu Romawi; surat wesel keluarga Medici membiayai kubah dan lukisan Renaisans; obligasi bank sentral menggerakkan armada kolonial; dan hari ini, deret angka probabilitas menentukan harga pangan hingga arah kota dalam hitungan mikrodetik.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--tinted" id="babak-patronase" aria-labelledby="ch1Heading">
+      <div class="gallery-wrap">
+        <div class="chapter-header">
+          <h2 id="ch1Heading" class="chapter-title" data-i18n="ch1_title">Harga Sebuah Pandangan</h2>
+          <div class="chapter-placard">
+            <span class="tabular" data-i18n="ch1_era">600 SM – 1650</span>
+            <span data-i18n="ch1_place">Lydia · Firenze · Delft &amp; Amsterdam</span>
+          </div>
+        </div>
+
+        <div class="vermeer-stage">
+          <div class="annotated-plate annotated-plate--vermeer">
+            <div class="vermeer-collage">
+              <div class="ledger-behind-eyes" aria-hidden="true">
+                <div class="ledger-behind-eyes__band">
+                  <div class="ledger-behind-eyes__track" data-ticker-dir="-1">
+                    <span>WISSELBANK 1609 · f 2.500 · VOC 18% · FLORIN ·&nbsp;</span>
+                    <span>WISSELBANK 1609 · f 2.500 · VOC 18% · FLORIN ·&nbsp;</span>
+                  </div>
+                  <div class="ledger-behind-eyes__sub" data-ticker-dir="1">
+                    <span>DEBITEUR · CREDITEUR · AMSTERDAM 1637 ·&nbsp;</span>
+                    <span>DEBITEUR · CREDITEUR · AMSTERDAM 1637 ·&nbsp;</span>
+                  </div>
+                  <div class="ledger-behind-eyes__track" data-ticker-dir="-1">
+                    <span>SEMPER AUGUSTUS · f 4.600 · BURSA SAHAM ·&nbsp;</span>
+                    <span>SEMPER AUGUSTUS · f 4.600 · BURSA SAHAM ·&nbsp;</span>
+                  </div>
+                </div>
+              </div>
+              <img
+                src="assets/torn-vermeer.png"
+                alt="Kolase Gadis dengan Anting Mutiara karya Vermeer dengan bagian mata robek memperlihatkan catatan buku besar bursa Amsterdam di belakangnya"
+                data-i18n-alt="alt_vermeer_main"
+                class="vermeer-collage__img"
+                width="598"
+                height="1026"
+                loading="lazy"
+              >
+
+              <span class="plate-anchor" data-annotation style="left: 52%; top: 14%;" aria-hidden="true">1</span>
+              <span class="plate-anchor" data-annotation style="left: 66%; top: 32%;" aria-hidden="true">2</span>
+            </div>
+
+            <svg class="leader-svg leader-svg--vermeer" data-annotation viewBox="0 0 520 520" preserveAspectRatio="none" aria-hidden="true">
+              <circle class="leader-dot" data-callout-idx="0" cx="148" cy="73" r="3.5" fill="#244236"/>
+              <path class="leader-path" data-callout-idx="0" d="M148 73 L285 73 L302 96" fill="none" stroke="#1B1917" stroke-width="1.1"/>
+              <circle class="leader-dot" data-callout-idx="1" cx="188" cy="166" r="3.5" fill="#244236"/>
+              <path class="leader-path" data-callout-idx="1" d="M188 166 L285 166 L302 252" fill="none" stroke="#1B1917" stroke-width="1.1"/>
+            </svg>
+
+            <div class="callout-rail callout-rail--vermeer" data-annotation>
+              <div class="specimen-callout" data-callout-card="0">
+                <span class="specimen-callout__num tabular">1</span>
+                <p class="specimen-callout__note" data-i18n="ch1_note_pearl">
+                  <strong>Pigmen Lintas Samudra:</strong> Biru ultramarin dari lapis lazuli Afghanistan pada serbannya dibeli dengan perak Amerika yang mengalir lewat jaringan niaga Belanda.
+                </p>
+              </div>
+              <div class="specimen-callout" data-callout-card="1">
+                <span class="specimen-callout__num tabular">2</span>
+                <p class="specimen-callout__note" data-i18n="ch1_note_eye">
+                  <strong>Sobekan Buku Besar (1602–1637):</strong> Di balik tatapan sang gadis, angka kurs Amsterdam Wisselbank dan saham VOC mengubah keindahan menjadi aset spekulatif.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="chapter-essay">
+            <p class="essay-lead" data-i18n="ch1_lead">
+              Kita sering memandang mahakarya klasik seolah lahir di ruang hampa spiritual, padahal setiap sapuan kuas Renaisans dan Zaman Keemasan Belanda berdiri di atas revolusi perbankan.
+            </p>
+            <p data-i18n="ch1_p1">
+              Di Firenze abad ke-15, keluarga Medici menemukan cara menyiasati larangan riba melalui surat wesel lintas mata uang (<em>lettere di cambio</em>). Selisih nilai tukar antara florin emas di Roma, Bruges, dan London mengalir kembali menjadi studio bagi Brunelleschi, Donatello, dan Michelangelo. Seni agung menjadi bahasa visual untuk melegitimasi kekayaan finansial baru.
+            </p>
+            <p data-i18n="ch1_p2">
+              Dua abad kemudian di Belanda, kelahiran bursa saham terbuka pertama lewat VOC (1602) dan Bank Wesel Amsterdam (1609) menyebarkan surplus modal ke kelas pedagang kota. Untuk pertama kalinya dalam sejarah Eropa, jutaan lukisan diproduksi bukan hanya untuk istana atau gereja, melainkan untuk ruang tamu warga; pada saat yang sama, demam bunga tulip tahun 1637 membuktikan bahwa imajinasi pasar sanggup melambungkan harga sekuntum umbi melampaui harga rumah di tepi kanal.
+            </p>
+
+            <aside class="companion-study">
+              <div class="companion-study__frame">
+                <img
+                  src="assets/youth-gaze.png"
+                  alt="Studi figur klasik menengadah"
+                  data-i18n-alt="alt_youth_thumb"
+                  class="companion-study__thumb"
+                  width="676"
+                  height="956"
+                  loading="lazy"
+                >
+              </div>
+              <p data-i18n="ch1_aside">
+                <strong>Dari Sakral ke Kontrak:</strong> Dalam seni Eropa pasca-Medici, tubuh dan langit lukisan tetap menengadah ke surga, namun kanvasnya dipesan melalui akta notaris, asuransi pelayaran, dan pembukuan entri ganda Luca Pacioli (1494).
+              </p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="babak-kedaulatan" aria-labelledby="ch2Heading">
+      <div class="gallery-wrap">
+        <div class="chapter-header">
+          <h2 id="ch2Heading" class="chapter-title" data-i18n="ch2_title">Kemudi Kekaisaran</h2>
+          <div class="chapter-placard">
+            <span class="tabular">1694 – 1913</span>
+            <span data-i18n="ch2_place">London · Philadelphia · St. Petersburg</span>
+          </div>
+        </div>
+
+        <div class="franklin-stage">
+          <div class="chapter-essay">
+            <p class="essay-lead" data-i18n="ch2_lead">
+              Ketika perang menjadi terlalu mahal untuk dibayar dengan emas di peti raja, negara modern menemukan senjata paling menentukan dalam sejarah geopolitik: utang publik dan uang kertas.
+            </p>
+            <p data-i18n="ch2_p1">
+              Pendirian Bank of England pada tahun 1694 lahir dari kebutuhan mendesak Inggris membangun armada laut melawan Prancis. Alih-alih merampas harta bangsawan, negara meminjam dari warga dan membayar bunga lewat pajak parlemen, sehingga lahirlah obligasi negara serta uang kertas yang dipercaya karena kredibilitas institusi, bukan semata berat logamnya.
+            </p>
+            <p data-i18n="ch2_p2">
+              Pada tahun 1729, Benjamin Franklin sebagai pencetak muda di Philadelphia menulis pamflet <em>A Modest Enquiry into the Nature and Necessity of a Paper-Currency</em>, lalu merancang cetakan daun alami pada lembaran uang kolonial agar mustahil dipalsukan. Namun sepanjang abad ke-19, setiap kekuatan besar dari Amerika hingga Kekaisaran Rusia tetap menggenggam kemudi ganda: uang kertas di dalam negeri, dan cadangan koin emas sebagai jangkar kepercayaan lintas benua.
+            </p>
+
+            <dl class="ledger-strip">
+              <div>
+                <dt class="tabular">1694</dt>
+                <dd data-i18n="ch2_fact1">Bank of England menerbitkan uang kertas untuk membiayai armada perang.</dd>
+              </div>
+              <div>
+                <dt class="tabular">1729</dt>
+                <dd data-i18n="ch2_fact2">Franklin mencetak mata uang kertas kolonial anti-pemalsuan di Pennsylvania.</dd>
+              </div>
+              <div>
+                <dt class="tabular">1897</dt>
+                <dd data-i18n="ch2_fact3">Reformasi Sergei Witte menambatkan koin emas 10 Rubel ke standar emas global.</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="annotated-plate annotated-plate--franklin">
+            <div class="callout-rail callout-rail--franklin" data-annotation>
+              <div class="specimen-callout" data-callout-card="2">
+                <span class="specimen-callout__num tabular">1</span>
+                <p class="specimen-callout__note" data-i18n="ch2_note_franklin">
+                  <strong>Pencetak &amp; Negarawan:</strong> Potret intaglio Franklin pada pecahan $100 merangkum pergeseran uang dari kerajinan tambang menjadi teknologi cetak negara.
+                </p>
+              </div>
+              <div class="specimen-callout" data-callout-card="3">
+                <span class="specimen-callout__num tabular">2</span>
+                <p class="specimen-callout__note" data-i18n="ch2_note_wheel">
+                  <strong>Poros Standar Emas:</strong> Kemudi koin 10 Rubel melambangkan abad ketika arus modal lintas kekaisaran dikemudikan oleh paritas emas.
+                </p>
+              </div>
+            </div>
+
+            <svg class="leader-svg leader-svg--franklin" data-annotation viewBox="0 0 540 460" preserveAspectRatio="none" aria-hidden="true">
+              <path class="leader-path" data-callout-idx="2" d="M214 96 L245 82 L374 82" fill="none" stroke="#1B1917" stroke-width="1.1"/>
+              <circle class="leader-dot" data-callout-idx="2" cx="374" cy="82" r="3.5" fill="#244236"/>
+              <path class="leader-path" data-callout-idx="3" d="M214 268 L245 288 L392 288" fill="none" stroke="#1B1917" stroke-width="1.1"/>
+              <circle class="leader-dot" data-callout-idx="3" cx="392" cy="288" r="3.5" fill="#244236"/>
+            </svg>
+
+            <figure class="franklin-monument">
+              <svg class="helm-compass" viewBox="0 0 240 240" aria-hidden="true">
+                <circle cx="120" cy="120" r="112" fill="none" stroke="#B9B09E" stroke-width="0.9" stroke-dasharray="3 5"/>
+                <circle cx="120" cy="120" r="96" fill="none" stroke="#7A5B21" stroke-width="0.8" stroke-opacity="0.55"/>
+                <path d="M120 4v12M120 224v12M4 120h12M224 120h12M38 38l8.5 8.5M193.5 193.5l8.5 8.5M202 38l-8.5 8.5M46.5 193.5L38 202" stroke="#7A5B21" stroke-width="1"/>
+              </svg>
+              <img
+                src="assets/franklin-helm.png"
+                alt="Kolase ukiran Benjamin Franklin menggenggam kemudi kapal dari koin emas sepuluh rubel"
+                data-i18n-alt="alt_franklin_main"
+                class="franklin-monument__img"
+                width="1005"
+                height="1342"
+                loading="lazy"
+              >
+              <span class="plate-anchor" data-annotation style="left: 48%; top: 18%;" aria-hidden="true">1</span>
+              <span class="plate-anchor" data-annotation style="left: 54%; top: 63%;" aria-hidden="true">2</span>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter--tinted" id="babak-kapital" aria-labelledby="ch3Heading">
+      <div class="gallery-wrap">
+        <div class="chapter-header">
+          <h2 id="ch3Heading" class="chapter-title" data-i18n="ch3_title">Katedral Kapital &amp; Jalan Raya Kertas Hijau</h2>
+          <div class="chapter-placard">
+            <span class="tabular">1914 – 1971</span>
+            <span data-i18n="ch3_place">New York · Bretton Woods · Pasar Dunia</span>
+          </div>
+        </div>
+
+        <div class="capital-panorama">
+          <div class="capital-panorama__art">
+            <figure class="tower-plinth">
+              <div class="tower-cloud-group">
+                <img
+                  src="assets/capital-tower.png"
+                  alt="Gedung pencakar langit bank bergaya Art Deco tahun 1928"
+                  data-i18n-alt="alt_tower_main"
+                  class="capital-tower-img"
+                  width="413"
+                  height="706"
+                  loading="lazy"
+                >
+                <img
+                  src="assets/baroque-clouds.png"
+                  alt=""
+                  aria-hidden="true"
+                  class="tower-clouds-img"
+                  width="800"
+                  height="393"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="museum-caption" data-i18n="ch3_tower_caption">
+                Menara perbankan Art Deco (1928): monumen batu kapur yang didirikan di puncak ekspansi kredit margin menjelang kehancuran bursa Oktober 1929.
+              </figcaption>
+            </figure>
+
+            <figure class="dollar-highway">
+              <div class="dollar-highway__stage">
+                <img
+                  src="assets/dollar-path.png"
+                  alt="Jalan panjang berliku yang tersusun dari lembaran uang kertas seratus dolar Amerika"
+                  data-i18n-alt="alt_dollar_path"
+                  class="dollar-highway__img"
+                  width="736"
+                  height="1104"
+                  loading="lazy"
+                >
+              </div>
+              <figcaption class="museum-caption" data-i18n="ch3_caption">
+                Koridor Bretton Woods (1944–1971): ketika perdagangan minyak, pangan, dan rekonstruksi pascaperang dunia dialirkan melalui satu mata uang cadangan, sebelum keterikatan terakhir dolar terhadap emas diputus pada Agustus 1971.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="broadsheet-columns capital-panorama__prose">
+            <p data-i18n="ch3_p1">
+              Memasuki abad ke-20, bangunan tertinggi di muka bumi bukan lagi katedral batu atau menara lonceng kerajaan, melainkan kantor pusat bank. Menara Art Deco seperti Industrial Trust Building tahun 1928 didirikan menjelang puncak euforia kredit Wall Street, hanya beberapa bulan sebelum keruntuhan bursa Oktober 1929 memperlihatkan betapa cepatnya kekayaan di atas kertas dapat menguap menjadi antrean pengangguran.
+            </p>
+            <p data-i18n="ch3_p2">
+              Dua perang dunia meruntuhkan tatanan lama Eropa dan melahirkan Perjanjian Bretton Woods (1944): seluruh mata uang utama dunia dipatok pada dolar Amerika Serikat, sementara dolar dijamin emas seharga $35 per troy ons. Ketika Presiden Richard Nixon menghentikan penukaran emas tersebut pada 15 Agustus 1971, seluruh ekonomi planet untuk pertama kalinya berjalan di atas uang fiat murni tanpa jangkar logam.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="babak-algoritma" aria-labelledby="ch4Heading">
+      <div class="gallery-wrap">
+        <div class="chapter-header">
+          <h2 id="ch4Heading" class="chapter-title" data-i18n="ch4_title">Para Filsuf di Depan Mesin Probabilitas</h2>
+          <div class="chapter-placard">
+            <span class="tabular">1971 – 2026</span>
+            <span data-i18n="ch4_place">Chicago · London · Jaringan Serat Optik</span>
+          </div>
+        </div>
+
+        <div class="scholars-showcase">
+          <div class="scholars-canvas" id="scholarsCanvas">
+            <img
+              src="assets/scholars-terminal.png"
+              alt="Tiga cendekiawan klasik menatap layar laptop bergrafik pasar saham dengan kotak deteksi visi komputer, dikelilingi bola armilari, buku kulit, dan piagam bersegel lilin"
+              data-i18n-alt="alt_scholars"
+              class="scholars-canvas__img"
+              width="1199"
+              height="573"
+              loading="lazy"
+            >
+
+            <div class="cv-reticle" id="cvReticle" data-annotation aria-hidden="true">
+              <svg class="cv-reticle__frame" viewBox="0 0 64 64">
+                <path d="M2 18V2h16M46 2h16v16M62 46v16H46M18 62H2V46" fill="none" stroke="currentColor" stroke-width="1.4"/>
+              </svg>
+              <span class="cv-reticle__readout tabular" id="cvReticleReadout">CONF 0.9412</span>
+            </div>
+
+            <button
+              type="button"
+              class="artifact-pin is-selected"
+              data-annotation
+              data-specimen="armillary"
+              style="--pin-x: 9.5%; --pin-y: 42%;"
+              aria-label="Inspeksi Bola Armilari Kosmologi"
+              data-i18n-aria="pin_1_aria"
+            >
+              <span class="tabular">I</span>
+            </button>
+
+            <button
+              type="button"
+              class="artifact-pin"
+              data-annotation
+              data-specimen="cv"
+              style="--pin-x: 58.5%; --pin-y: 25%;"
+              aria-label="Inspeksi Kotak Visi Komputer 1.0000"
+              data-i18n-aria="pin_2_aria"
+            >
+              <span class="tabular">II</span>
+            </button>
+
+            <button
+              type="button"
+              class="artifact-pin"
+              data-annotation
+              data-specimen="charter"
+              style="--pin-x: 49.5%; --pin-y: 88%;"
+              aria-label="Inspeksi Piagam Segel Lilin dan Terminal Grafik"
+              data-i18n-aria="pin_3_aria"
+            >
+              <span class="tabular">III</span>
+            </button>
+          </div>
+
+          <div class="specimen-reader" id="specimenReader" data-annotation aria-live="polite">
+            <div class="specimen-tabs" role="tablist" aria-label="Pilih detail artefak untuk dibaca" data-i18n-aria="spec_tablist_aria">
+              <button type="button" role="tab" class="specimen-tab is-selected" aria-selected="true" data-specimen-tab="armillary" data-i18n="spec_tab_1">
+                I · Bola Armilari &amp; Ramalan
+              </button>
+              <button type="button" role="tab" class="specimen-tab" aria-selected="false" data-specimen-tab="cv" data-i18n="spec_tab_2">
+                II · Skor Keyakinan 1.0000
+              </button>
+              <button type="button" role="tab" class="specimen-tab" aria-selected="false" data-specimen-tab="charter" data-i18n="spec_tab_3">
+                III · Segel Lilin ke Layar Likuid
+              </button>
+            </div>
+
+            <div class="specimen-detail" data-specimen-panel="armillary">
+              <h3 data-i18n="spec_1_h">Dari Gerak Bintang ke Model Kuantitatif</h3>
+              <p data-i18n="spec_1_p">
+                Thales dari Miletus konon menyewa seluruh alat peras zaitun setelah menghitung musim panen lewat astronomi, sebuah transaksi yang dikenang sebagai kontrak opsi paling awal dalam sejarah Yunani. Bola armilari dan peta langit di meja para cendekiawan mengingatkan bahwa hasrat memetakan masa depan selalu menjadi akar dari setiap instrumen keuangan.
+              </p>
+            </div>
+
+            <div class="specimen-detail" data-specimen-panel="cv" hidden>
+              <h3 data-i18n="spec_2_h">Ketika Pasar Membaca Wajah Manusia</h3>
+              <p data-i18n="spec_2_p">
+                Kotak bidik putih bertuliskan <code class="tabular">0.7324</code> dan <code class="tabular">1.0000</code> merangkum babak mutakhir uang: algoritma perdagangan frekuensi tinggi memindai nada suara gubernur bank sentral, citra satelit pelabuhan, dan ekspresi publik untuk mengeksekusi transaksi sebelum mata manusia sempat berkedip.
+              </p>
+            </div>
+
+            <div class="specimen-detail" data-specimen-panel="charter" hidden>
+              <h3 data-i18n="spec_3_h">Kontrak Bersegel Lilin di Bawah Cahaya Layar</h3>
+              <p data-i18n="spec_3_p">
+                Lebih dari 90 persen uang beredar dunia kini tidak pernah dicetak di atas kertas maupun ditempa menjadi koin; ia hidup sebagai entri basis data terenkripsi. Namun tepat seperti piagam bersegel lilin merah di bawah laptop itu, seluruh nilainya masih bertumpu pada satu hal purba yang sama: kepercayaan bersama bahwa hari esok masih mengakui janji hari ini.
+              </p>
+            </div>
+          </div>
+
+          <div class="broadsheet-columns">
+            <p data-i18n="ch4_p1">
+              Jika seorang sarjana abad ke-16 dihadapkan pada terminal pasar modern, keterkejutannya bukan pada kaca yang menyala, melainkan pada kecepatan waktu yang dipadatkan menjadi grafik. Dahulu kabar kapal rempah yang karam membutuhkan enam bulan untuk mengguncang bursa Amsterdam; kini gelombang cahaya di kabel bawah laut memindahkan triliunan dolar lintas samudra dalam milidetik.
+            </p>
+            <p data-i18n="ch4_p2">
+              Namun dari keping elektrum Lydia hingga algoritma penentu harga abad ke-21, pertanyaan terdalam sejarah tidak pernah berubah: apakah uang tetap menjadi alat untuk memelihara kehidupan dan kebudayaan manusia, atau manusia yang perlahan diubah menjadi sekadar angka keyakinan di dalam buku besar mesin?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chronology" id="kronologi" aria-labelledby="chronoHeading">
+      <div class="gallery-wrap">
+        <div class="chapter-header">
+          <h2 id="chronoHeading" class="chapter-title" data-i18n="chrono_title">Ikhtisar Buku Besar Sejarah</h2>
+          <div class="chapter-placard">
+            <span class="tabular" data-i18n="chrono_count">8 Titik Balik Moneter</span>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="archival-table">
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="th_year">Tahun</th>
+                <th scope="col" data-i18n="th_form">Wujud Uang</th>
+                <th scope="col" data-i18n="th_locus">Pusat Sejarah</th>
+                <th scope="col" data-i18n="th_impact">Dampak Peradaban</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="tabular" data-i18n="row1_y">~600 SM</td>
+                <td data-i18n="row1_f">Koin Elektrum Bercap Singa</td>
+                <td>Sardis, Lydia</td>
+                <td data-i18n="row1_i">Standarisasi nilai oleh negara; lahirnya pasar ritel kota dan tentara bayaran lintas wilayah.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1397</td>
+                <td data-i18n="row2_f">Surat Wesel &amp; Buku Besar Ganda</td>
+                <td data-i18n="row2_l">Firenze</td>
+                <td data-i18n="row2_i">Banco Medici membiayai perdagangan Eropa sekaligus patronase arsitektur dan lukisan Renaisans.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1602 – 1637</td>
+                <td data-i18n="row3_f">Saham Terbuka &amp; Giro Wisselbank</td>
+                <td>Amsterdam</td>
+                <td data-i18n="row3_i">Ekspedisi maritim global, ledakan pasar seni rumah tangga, dan gelembung spekulatif Tulipmania.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1694</td>
+                <td data-i18n="row4_f">Uang Kertas Bank Sentral &amp; Obligasi</td>
+                <td>London</td>
+                <td data-i18n="row4_i">Negara mampu memobilisasi utang jangka panjang untuk membiayai perang industri dan armada laut.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1729 – 1792</td>
+                <td data-i18n="row5_f">Kertas Kolonial &amp; Dolar Republik</td>
+                <td>Philadelphia</td>
+                <td data-i18n="row5_i">Mata uang cetak menjadi instrumen kemerdekaan politik dan penyatuan ekonomi republik baru.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1928 – 1929</td>
+                <td data-i18n="row6_f">Kredit Margin &amp; Pencakar Langit Bank</td>
+                <td>New York</td>
+                <td data-i18n="row6_i">Euforia spekulasi saham mendirikan menara Art Deco sebelum memicu Depresi Besar global.</td>
+              </tr>
+              <tr>
+                <td class="tabular">1944 – 1971</td>
+                <td data-i18n="row7_f">Koridor Dolar Bretton Woods ke Fiat</td>
+                <td>Bretton Woods</td>
+                <td data-i18n="row7_i">Dolar menjadi jalan raya perdagangan dunia, lalu melepaskan jangkar emas terakhir pada 1971.</td>
+              </tr>
+              <tr>
+                <td class="tabular">2009 – 2026</td>
+                <td data-i18n="row8_f">Buku Besar Digital &amp; Likuiditas Algoritmik</td>
+                <td data-i18n="row8_l">Jaringan Global</td>
+                <td data-i18n="row8_i">Uang berubah menjadi sinyal data berkecepatan cahaya yang dihitung model probabilitas.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="colophon" role="contentinfo">
+    <div class="gallery-wrap colophon__inner">
+      <div class="colophon__brand">
+        <p class="colophon__title" data-i18n="footer_title">Mitos Nilai, Janji Sejarah</p>
+        <p class="colophon__desc" data-i18n="footer_desc">
+          Esai pameran kuratorial independen mengenai sejarah moneter dan kebudayaan visual. Disusun sebagai ruang baca arsip terbuka tanpa pelacakan data pengunjung.
+        </p>
+      </div>
+      <div class="colophon__actions">
+        <a href="#pembuka" class="back-top" data-i18n="back_top">Kembali ke beranda pameran</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

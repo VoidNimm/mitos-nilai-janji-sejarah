@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-26T08:15:00Z",
+  "title": "Design System: Tinta, Emas, & Sejarah",
+  "extensions": {
+    "colorMeta": {
+      "accent-intaglio": {
+        "role": "primary",
+        "displayName": "Intaglio Banknote Green",
+        "canonical": "#244236",
+        "tonalRamp": [
+          "oklch(18% 0.036 162)",
+          "oklch(28% 0.044 162)",
+          "oklch(35% 0.048 162)",
+          "oklch(48% 0.052 162)",
+          "oklch(60% 0.048 162)",
+          "oklch(72% 0.038 162)",
+          "oklch(84% 0.024 162)",
+          "oklch(94% 0.012 162)"
+        ]
+      },
+      "accent-bronze": {
+        "role": "secondary",
+        "displayName": "Struck Coin Bronze",
+        "canonical": "#7A5B21",
+        "tonalRamp": [
+          "oklch(18% 0.042 80)",
+          "oklch(30% 0.064 80)",
+          "oklch(42% 0.082 80)",
+          "oklch(49% 0.088 80)",
+          "oklch(62% 0.082 80)",
+          "oklch(74% 0.064 80)",
+          "oklch(85% 0.040 80)",
+          "oklch(94% 0.018 80)"
+        ]
+      },
+      "bg-gallery": {
+        "role": "neutral",
+        "displayName": "Warm Archival Paper",
+        "canonical": "#F8F4EB",
+        "tonalRamp": [
+          "oklch(20% 0.013 88)",
+          "oklch(32% 0.013 88)",
+          "oklch(45% 0.013 88)",
+          "oklch(58% 0.013 88)",
+          "oklch(70% 0.013 88)",
+          "oklch(82% 0.013 88)",
+          "oklch(91% 0.013 88)",
+          "oklch(96.6% 0.013 88)"
+        ]
+      },
+      "bg-alcove": {
+        "role": "neutral",
+        "displayName": "Exhibition Alcove Parchment",
+        "canonical": "#EFE9DA",
+        "tonalRamp": [
+          "oklch(20% 0.020 87)",
+          "oklch(32% 0.022 87)",
+          "oklch(45% 0.022 87)",
+          "oklch(58% 0.022 87)",
+          "oklch(70% 0.022 87)",
+          "oklch(82% 0.022 87)",
+          "oklch(89% 0.022 87)",
+          "oklch(93.4% 0.022 87)"
+        ]
+      },
+      "bg-paper-tag": {
+        "role": "neutral",
+        "displayName": "Specimen Tag Ivory",
+        "canonical": "#FCFBF7",
+        "tonalRamp": [
+          "oklch(20% 0.007 92)",
+          "oklch(33% 0.007 92)",
+          "oklch(46% 0.007 92)",
+          "oklch(59% 0.007 92)",
+          "oklch(72% 0.007 92)",
+          "oklch(84% 0.007 92)",
+          "oklch(93% 0.007 92)",
+          "oklch(98.6% 0.007 92)"
+        ]
+      },
+      "bg-vault": {
+        "role": "neutral",
+        "displayName": "Numismatic Vault Green",
+        "canonical": "#1E332B",
+        "tonalRamp": [
+          "oklch(16% 0.028 163)",
+          "oklch(29.2% 0.036 163)",
+          "oklch(41% 0.036 163)",
+          "oklch(53% 0.036 163)",
+          "oklch(65% 0.032 163)",
+          "oklch(76% 0.024 163)",
+          "oklch(86% 0.016 163)",
+          "oklch(94% 0.009 163)"
+        ]
+      },
+      "ink-primary": {
+        "role": "neutral",
+        "displayName": "Iron-Gall Charcoal",
+        "canonical": "#1B1917",
+        "tonalRamp": [
+          "oklch(15% 0.006 67)",
+          "oklch(21.4% 0.006 67)",
+          "oklch(35% 0.006 67)",
+          "oklch(48% 0.006 67)",
+          "oklch(61% 0.006 67)",
+          "oklch(74% 0.006 67)",
+          "oklch(85% 0.006 67)",
+          "oklch(95% 0.006 67)"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Walnut Essay Ink",
+        "canonical": "#4D463E",
+        "tonalRamp": [
+          "oklch(16% 0.014 72)",
+          "oklch(28% 0.016 72)",
+          "oklch(39.6% 0.016 72)",
+          "oklch(52% 0.016 72)",
+          "oklch(64% 0.016 72)",
+          "oklch(76% 0.015 72)",
+          "oklch(86% 0.012 72)",
+          "oklch(95% 0.008 72)"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Aged Sepia Label",
+        "canonical": "#625A50",
+        "tonalRamp": [
+          "oklch(16% 0.016 73)",
+          "oklch(31% 0.019 73)",
+          "oklch(47.4% 0.019 73)",
+          "oklch(58% 0.019 73)",
+          "oklch(69% 0.018 73)",
+          "oklch(79% 0.015 73)",
+          "oklch(88% 0.012 73)",
+          "oklch(95% 0.008 73)"
+        ]
+      },
+      "ink-on-vault": {
+        "role": "neutral",
+        "displayName": "Vault Parchment",
+        "canonical": "#F6F2E8",
+        "tonalRamp": [
+          "oklch(18% 0.015 88)",
+          "oklch(31% 0.015 88)",
+          "oklch(44% 0.015 88)",
+          "oklch(57% 0.015 88)",
+          "oklch(70% 0.015 88)",
+          "oklch(81% 0.015 88)",
+          "oklch(90% 0.015 88)",
+          "oklch(95.9% 0.015 88)"
+        ]
+      },
+      "ink-on-vault-sub": {
+        "role": "neutral",
+        "displayName": "Vault Celadon Subtext",
+        "canonical": "#CBD6CF",
+        "tonalRamp": [
+          "oklch(18% 0.017 153)",
+          "oklch(30% 0.017 153)",
+          "oklch(43% 0.017 153)",
+          "oklch(56% 0.017 153)",
+          "oklch(68% 0.017 153)",
+          "oklch(78% 0.017 153)",
+          "oklch(86.2% 0.017 153)",
+          "oklch(95% 0.011 153)"
+        ]
+      },
+      "rule-hairline": {
+        "role": "neutral",
+        "displayName": "Gallery Hairline Rule",
+        "canonical": "#DDD6C6",
+        "tonalRamp": [
+          "oklch(18% 0.021 86)",
+          "oklch(31% 0.023 86)",
+          "oklch(44% 0.023 86)",
+          "oklch(57% 0.023 86)",
+          "oklch(69% 0.023 86)",
+          "oklch(79% 0.023 86)",
+          "oklch(87.6% 0.023 86)",
+          "oklch(95% 0.015 86)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Ledger Structural Rule",
+        "canonical": "#B9B09E",
+        "tonalRamp": [
+          "oklch(18% 0.024 84)",
+          "oklch(31% 0.026 84)",
+          "oklch(44% 0.026 84)",
+          "oklch(56% 0.026 84)",
+          "oklch(66% 0.026 84)",
+          "oklch(75.8% 0.026 84)",
+          "oklch(86% 0.022 84)",
+          "oklch(95% 0.014 84)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Monumental two-line exhibition poster title centered in the opening foyer."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Chronological exhibition room titles and ledger section headings."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Curatorial prologue thesis statement, drawer heading, colophon title, and specimen detail headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Long-form bilingual curatorial essays and two-column broadsheet prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Museum wall placards, tabular historical dates, specimen callout badges, and header controls."
+      }
+    },
+    "shadows": [
+      {
+        "name": "exhibition-ribbon",
+        "value": "0 4px 12px rgba(27, 25, 23, 0.09)",
+        "purpose": "Soft paper lift under the tilted (-2.1deg) archival status ribbon in the gallery header; all other surfaces sit completely flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-museum",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Unhurried curatorial easing (--ease-museum) for the Index catalog drawer slide (0.42s), backdrop fade (0.35s), catalog link glide (0.25s), and artifact pin scale (0.25s)."
+      },
+      {
+        "name": "transition-ink",
+        "value": "0.2s ease",
+        "purpose": "Subtle ink and border color shifts on header triggers, bilingual language toggles, and specimen reader tabs."
+      },
+      {
+        "name": "scroll-ledger-parallax",
+        "value": "translate3d(var(--ledger-shift, -6%), 0, 0)",
+        "purpose": "Scroll-driven counter-directional movement of Amsterdam Wisselbank ledger tracks behind Vermeer's torn eye mask (disabled under prefers-reduced-motion: reduce)."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "960px" },
+      { "name": "lg", "value": "1120px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Index Catalog Trigger",
+      "kind": "button",
+      "refersTo": "index-trigger",
+      "description": "Top-left museum header trigger opening the chronological exhibition room catalog drawer.",
+      "html": "<button type=\"button\" class=\"ds-index-trigger\"><svg width=\"18\" height=\"14\" viewBox=\"0 0 18 14\" aria-hidden=\"true\"><path d=\"M1 2h16M1 7h16M1 12h16\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"square\"/></svg><span>Index</span></button>",
+      "css": ".ds-index-trigger { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.25rem; background: none; border: 0; border-radius: 0; font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.95rem; font-weight: 400; letter-spacing: 0.01em; color: var(--ink-primary, #1B1917); cursor: pointer; transition: color 0.2s ease; } .ds-index-trigger:hover { color: var(--accent-intaglio, #244236); } .ds-index-trigger:focus-visible { outline: 2px solid var(--accent-intaglio, #244236); outline-offset: 3px; }"
+    },
+    {
+      "name": "Bilingual & Specimen Notes Controls",
+      "kind": "nav",
+      "refersTo": "control-toggle",
+      "description": "Top-right gallery utility bar pairing the ID / EN language toggle with the specimen annotations reticle switch.",
+      "html": "<div class=\"ds-bar-controls\"><div class=\"ds-lang-switch\" role=\"group\" aria-label=\"Pilihan bahasa\"><button type=\"button\" class=\"ds-lang-btn is-active\" aria-pressed=\"true\">ID</button><span class=\"ds-lang-sep\" aria-hidden=\"true\">/</span><button type=\"button\" class=\"ds-lang-btn\" aria-pressed=\"false\">EN</button></div><button type=\"button\" class=\"ds-notes-toggle is-active\" aria-pressed=\"true\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"5.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"/><circle cx=\"8\" cy=\"8\" r=\"1.5\" fill=\"currentColor\"/></svg><span>CATATAN</span></button></div>",
+      "css": ".ds-bar-controls { display: inline-flex; align-items: center; gap: 1.1rem; font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.78rem; letter-spacing: 0.05em; } .ds-lang-switch { display: inline-flex; align-items: center; gap: 0.35rem; } .ds-lang-btn, .ds-notes-toggle { background: none; border: 0; border-radius: 0; font: inherit; letter-spacing: inherit; cursor: pointer; transition: color 0.2s ease; } .ds-lang-btn { padding: 0.15rem 0.2rem; color: var(--ink-muted, #625A50); font-weight: 400; } .ds-lang-btn.is-active { color: var(--ink-primary, #1B1917); font-weight: 600; } .ds-lang-btn:hover { color: var(--ink-primary, #1B1917); } .ds-lang-sep { color: var(--ink-muted, #625A50); } .ds-notes-toggle { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.15rem 0.25rem; color: var(--ink-muted, #625A50); font-weight: 600; } .ds-notes-toggle.is-active, .ds-notes-toggle:hover { color: var(--accent-intaglio, #244236); } .ds-lang-btn:focus-visible, .ds-notes-toggle:focus-visible { outline: 2px solid var(--accent-intaglio, #244236); outline-offset: 3px; }"
+    },
+    {
+      "name": "Exhibition Status Ribbon",
+      "kind": "chip",
+      "refersTo": "exhibition-ribbon",
+      "description": "Tilted ivory paper tag pinned beneath the gallery header controls; the sole shadow-bearing element in the system.",
+      "html": "<div class=\"ds-exhibition-ribbon\">Pameran arsip terbuka</div>",
+      "css": ".ds-exhibition-ribbon { display: inline-block; background-color: var(--bg-paper-tag, #FCFBF7); color: var(--ink-secondary, #4D463E); font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.8125rem; line-height: 1.25; padding: 0.3rem 0.7rem; border-radius: 0; transform: rotate(-2.1deg); box-shadow: 0 4px 12px rgba(27, 25, 23, 0.09); white-space: nowrap; }"
+    },
+    {
+      "name": "Artifact Inspection Pin",
+      "kind": "button",
+      "refersTo": "artifact-pin",
+      "description": "Circular Roman-numeral specimen pin overlaid on archival collages to switch active curatorial readings.",
+      "html": "<div class=\"ds-pin-demo\"><button type=\"button\" class=\"ds-artifact-pin is-selected\" aria-label=\"Spesimen I\"><span>I</span></button><button type=\"button\" class=\"ds-artifact-pin\" aria-label=\"Spesimen II\"><span>II</span></button></div>",
+      "css": ".ds-pin-demo { display: inline-flex; align-items: center; gap: 0.85rem; padding: 0.5rem; background-color: var(--bg-alcove, #EFE9DA); } .ds-artifact-pin { width: 2.1rem; height: 2.1rem; border-radius: 50%; background-color: var(--bg-paper-tag, #FCFBF7); color: var(--ink-primary, #1B1917); border: 1.5px solid var(--ink-primary, #1B1917); font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.78rem; font-weight: 600; font-variant-numeric: tabular-nums; display: grid; place-items: center; cursor: pointer; transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.25s var(--ease-museum, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-artifact-pin:hover, .ds-artifact-pin.is-selected { background-color: var(--accent-intaglio, #244236); border-color: var(--accent-intaglio, #244236); color: var(--ink-on-vault, #F6F2E8); transform: scale(1.08); } .ds-artifact-pin:focus-visible { outline: 2px solid var(--accent-intaglio, #244236); outline-offset: 3px; }"
+    },
+    {
+      "name": "Specimen Callout Card",
+      "kind": "card",
+      "refersTo": "specimen-callout",
+      "description": "Numbered museum specimen note paired with SVG leader lines in annotated artwork plates.",
+      "html": "<div class=\"ds-specimen-callout\"><span class=\"ds-specimen-num\">1</span><p class=\"ds-specimen-note\"><strong>Sobekan Buku Besar (1602–1637):</strong> Di balik tatapan sang gadis, angka kurs Amsterdam Wisselbank mengubah keindahan menjadi aset spekulatif.</p></div>",
+      "css": ".ds-specimen-callout { max-width: 16rem; font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.85rem; line-height: 1.45; color: var(--ink-secondary, #4D463E); } .ds-specimen-num { display: inline-grid; place-items: center; width: 1.35rem; height: 1.35rem; margin-bottom: 0.35rem; border-radius: 50%; background-color: var(--accent-intaglio, #244236); color: var(--ink-on-vault, #F6F2E8); font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; } .ds-specimen-note { margin: 0; background-color: var(--bg-paper-tag, #FCFBF7); border: 1px solid var(--rule-strong, #B9B09E); border-radius: 0; padding: 0.65rem 0.8rem; } .ds-specimen-note strong { color: var(--ink-primary, #1B1917); font-weight: 600; }"
+    },
+    {
+      "name": "Interactive Specimen Reader",
+      "kind": "card",
+      "refersTo": "specimen-reader",
+      "description": "Flat ivory inspection box with underlined specimen tabs, Caslon heading, and tabular inline code chips.",
+      "html": "<div class=\"ds-specimen-reader\"><div class=\"ds-specimen-tabs\" role=\"tablist\"><button type=\"button\" role=\"tab\" class=\"ds-specimen-tab\" aria-selected=\"false\">I · Bola Armilari</button><button type=\"button\" role=\"tab\" class=\"ds-specimen-tab is-selected\" aria-selected=\"true\">II · Skor Keyakinan 1.0000</button></div><div class=\"ds-specimen-detail\"><h3>Ketika Pasar Membaca Wajah Manusia</h3><p>Kotak bidik bertuliskan <code>0.7324</code> dan <code>1.0000</code> merangkum algoritma perdagangan frekuensi tinggi.</p></div></div>",
+      "css": ".ds-specimen-reader { border: 1px solid var(--rule-strong, #B9B09E); border-radius: 0; background-color: var(--bg-paper-tag, #FCFBF7); padding: 1.5rem 1.75rem; max-width: 38rem; } .ds-specimen-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding-bottom: 0.9rem; margin-bottom: 1.15rem; border-bottom: 1px solid var(--rule-hairline, #DDD6C6); font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.88rem; } .ds-specimen-tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 0.3rem 0.15rem; font: inherit; color: var(--ink-muted, #625A50); font-weight: 600; cursor: pointer; transition: color 0.2s ease, border-color 0.2s ease; } .ds-specimen-tab:hover { color: var(--ink-primary, #1B1917); } .ds-specimen-tab.is-selected { color: var(--accent-intaglio, #244236); border-bottom-color: var(--accent-intaglio, #244236); } .ds-specimen-tab:focus-visible { outline: 2px solid var(--accent-intaglio, #244236); outline-offset: 3px; } .ds-specimen-detail h3 { margin: 0 0 0.55rem; font-family: var(--font-display, 'Libre Caslon Display', Georgia, serif); font-weight: 400; font-size: 1.65rem; line-height: 1.2; color: var(--ink-primary, #1B1917); } .ds-specimen-detail p { margin: 0; font-family: var(--font-prose, 'EB Garamond', Georgia, serif); font-size: 1.15rem; line-height: 1.62; color: var(--ink-secondary, #4D463E); } .ds-specimen-detail code { font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.92em; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent-intaglio, #244236); background-color: var(--bg-alcove, #EFE9DA); padding: 0.08rem 0.35rem; }"
+    },
+    {
+      "name": "Index Catalog Drawer Entry",
+      "kind": "nav",
+      "refersTo": "index-drawer",
+      "description": "Chronological room link row inside the slide-over Index drawer with bronze tabular era and horizontal hover glide.",
+      "html": "<div class=\"ds-index-surface\"><a href=\"#babak-patronase\" class=\"ds-index-link\"><span class=\"ds-index-era\">600 SM – 1650</span><span class=\"ds-index-title\">Harga Sebuah Pandangan: Logam, Niaga, &amp; Kanvas</span><span class=\"ds-index-medium\">Lydia, Firenze, &amp; Bursa Amsterdam</span></a></div>",
+      "css": ".ds-index-surface { background-color: var(--bg-gallery, #F8F4EB); border-top: 1px solid var(--rule-hairline, #DDD6C6); border-bottom: 1px solid var(--rule-hairline, #DDD6C6); max-width: 28rem; } .ds-index-link { display: grid; gap: 0.2rem; padding: 1rem 0.5rem; text-decoration: none; color: var(--ink-primary, #1B1917); transition: transform 0.25s var(--ease-museum, cubic-bezier(0.16, 1, 0.3, 1)), color 0.2s ease; } .ds-index-link:hover { transform: translateX(6px); color: var(--accent-intaglio, #244236); } .ds-index-link:focus-visible { outline: 2px solid var(--accent-intaglio, #244236); outline-offset: 2px; } .ds-index-era { font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.78rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent-bronze, #7A5B21); } .ds-index-title { font-family: var(--font-display, 'Libre Caslon Display', Georgia, serif); font-size: 1.3rem; line-height: 1.25; } .ds-index-medium { font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.85rem; color: var(--ink-secondary, #4D463E); }"
+    },
+    {
+      "name": "Archival Chronology Ledger Table",
+      "kind": "custom",
+      "refersTo": "archival-table",
+      "description": "Border-collapsed historical ledger set on alcove parchment with tabular intaglio era column and 1px rules.",
+      "html": "<table class=\"ds-archival-table\"><thead><tr><th scope=\"col\">Tahun</th><th scope=\"col\">Wujud Uang</th><th scope=\"col\">Dampak Peradaban</th></tr></thead><tbody><tr><td>~600 SM</td><td>Koin Elektrum Bercap Singa</td><td>Standarisasi nilai oleh negara; lahirnya pasar ritel kota.</td></tr><tr><td>1602 – 1637</td><td>Saham Terbuka &amp; Giro Wisselbank</td><td>Ekspedisi maritim global dan ledakan pasar seni rumah tangga.</td></tr></tbody></table>",
+      "css": ".ds-archival-table { width: 100%; border-collapse: collapse; background-color: var(--bg-alcove, #EFE9DA); font-family: var(--font-ui, 'Source Sans 3', 'Segoe UI', sans-serif); font-size: 0.92rem; line-height: 1.5; } .ds-archival-table th { text-align: left; font-weight: 600; font-size: 0.82rem; letter-spacing: 0.04em; color: var(--ink-primary, #1B1917); padding: 0.65rem 1rem 0.65rem 0.5rem; border-bottom: 1px solid var(--rule-strong, #B9B09E); } .ds-archival-table td { padding: 0.85rem 1rem 0.85rem 0.5rem; border-bottom: 1px solid var(--rule-hairline, #DDD6C6); vertical-align: top; color: var(--ink-secondary, #4D463E); } .ds-archival-table td:first-child { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent-intaglio, #244236); white-space: nowrap; } .ds-archival-table td:nth-child(2) { font-weight: 600; color: var(--ink-primary, #1B1917); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Numismatic Cabinet & Broadsheet Gallery",
+    "overview": "This visual world treats the screen not as a fintech editorial blog or an interactive SaaS timeline, but as a quiet archival gallery wall inspired by museum monograph exhibitions (anchored to the Kunsthistorisches Museum Wien Once in a Lifetime composition). Transparent cutouts of Baroque oil paintings, intaglio currency engravings, limestone banking towers, and contemporary computer-vision terminals sit directly upon warm cotton-rag paper surfaces, separated only by fine 1px ledger rules and museum wall placards. The interface recedes so historical artifacts carry the visual argument from the first viewport down through five chronological rooms.\n\nMateriality and restraint govern both pace and motion. Surfaces reject rounded dashboard cards, decorative gradients, and floating drop-shadow grids in favor of razor-cut rectangular paper slips (0px radius), tabular historical numerals, and thin SVG specimen leader lines. Transitions move with unhurried curatorial poise (--ease-museum: cubic-bezier(0.16, 1, 0.3, 1)), while scroll-driven motion is reserved for a single narrative specimen—the counter-scrolling Amsterdam Wisselbank ledger visible solely through the pixel-masked tear across Vermeer's gaze—and stands down cleanly under prefers-reduced-motion: reduce. Where the initial surface brief proposed two typefaces and lighter accent hues, the shipped build deepens intaglio green (#244236) and coin bronze (#7A5B21) for accessible contrast on warm paper and introduces EB Garamond alongside Libre Caslon Display and Source Sans 3 to sustain long-form bilingual reading (ID / EN).",
+    "keyCharacteristics": [
+      "Warm archival paper rooms (#F8F4EB and #EFE9DA) articulated by 1px hairline (#DDD6C6) and structural ledger (#B9B09E) rules rather than card chrome.",
+      "Three-tier curatorial typography pairing monumental Libre Caslon Display titles, EB Garamond essay prose, and tabular Source Sans 3 museum wall placards.",
+      "Transparent painting and currency cutouts grounded directly onto 1px structural rules or full-bleed viewport edges so no cropped edge floats unanchored.",
+      "Specimen inspection mechanics built from 1.1px orthogonal-diagonal SVG leader lines, #FCFBF7 ivory paper tags, and circular 50% Roman-numeral artifact pins.",
+      "Flat paper elevation across the entire exhibition, broken solely by a -2.1deg tilted status ribbon carrying the system's single soft shadow."
+    ],
+    "rules": [
+      {
+        "name": "The Scarce Ink Rule",
+        "body": "Intaglio green (#244236) and coin bronze (#7A5B21) act like engraved seals stamped onto paper—restricted to dates, active pins, tabs, leader anchor dots, and focus rings, never spread across large card backgrounds or decorative gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The Alternating Room Rule",
+        "body": "Long curatorial scrolls pace visual fatigue by alternating primary archival paper (#F8F4EB) with warm alcove parchment (#EFE9DA) from room to room, reserving deep vault green (#1E332B) strictly for the final colophon.",
+        "section": "colors"
+      },
+      {
+        "name": "The True-Cut Display Rule",
+        "body": "Libre Caslon Display ships as a single-weight (400) engraved display face; achieve hierarchy through generous scale (clamp(2.35rem, 4.4vw, 5.75rem)) and tight negative tracking (-0.015em to -0.02em), never through bold weights on display headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Chronology Rule",
+        "body": "Every historical date range (600 SM – 2026), ledger year, callout badge number, and quantitative market readout (0.7324, 1.0000) enables font-variant-numeric: tabular-nums so numerals align cleanly across vertical columns and live language switches.",
+        "section": "typography"
+      },
+      {
+        "name": "The One-Shadow Ribbon Rule",
+        "body": "Every specimen card, reader panel, table, pin, and slide-over drawer sits completely flat on the paper plane (box-shadow: none); ambient shadow (0 4px 12px rgba(27, 25, 23, 0.09)) belongs exclusively to the tilted header exhibition ribbon.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do terminate transparent collage cutouts directly on a 1px solid #B9B09E structural rule (--rule-strong) or flush against a viewport boundary so cropped edges read as deliberate architectural ledges.",
+      "Do keep every card, callout note, tab, button, and drawer sharp-cornered (0px radius), reserving 50% circles strictly for numbered callout badges and interactive artifact pins.",
+      "Do apply font-variant-numeric: tabular-nums to all historical eras, dates, catalog indices, and quantitative readouts (0.7324, 1.0000).",
+      "Do align chapter era and locus placards horizontally on the baseline beside Libre Caslon Display headings above a 1px solid #B9B09E bottom border.",
+      "Do honor prefers-reduced-motion: reduce by disabling scroll-driven collage parallax and collapsing CSS transition/animation durations to 0.01ms."
+    ],
+    "donts": [
+      "Don't apply box-shadow to specimen cards, reader containers, tables, pins, or drawers; reserve ambient shadow (0 4px 12px rgba(27, 25, 23, 0.09)) exclusively for the tilted header exhibition ribbon.",
+      "Don't introduce rounded rectangle corners (4px–16px), pill buttons, decorative gradients, or frosted-glass cards that break the archival rag-paper illusion.",
+      "Don't stack uppercase eyebrow kickers above display or chapter headings; place contextual metadata in flanking poster columns, side placard rails, or baseline-aligned chapter placards.",
+      "Don't apply bold weights (600–700) to Libre Caslon Display, which is a single-weight (400) engraved display face and will trigger browser faux-bold synthesis."
+    ]
+  }
+}
